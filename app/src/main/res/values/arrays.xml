@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="xposed_scope">
+        <!-- Optional fallback; select your target APK inside LSPosed Manager -->
+        <item>android</item>
+    </string-array>
+</resources>
